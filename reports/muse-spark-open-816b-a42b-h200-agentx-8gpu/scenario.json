@@ -37,13 +37,13 @@
   "model": "muse-spark-open-816b-a42b-nvfp4",
   "objective": "max output tok/s per accelerator subject to the scenario's SLOs",
   "pinned_stack": {
-    "blis": "v0.19.0",
+    "blis": "v0.19.1",
     "data": "embedded",
     "engine_version": "0.34.0+0fda86a35419",
     "kernel": "unpinned",
     "resolved": {
       "blis": {
-        "sha256": "ab2cbc0430d928fb009b24a9941f0f705447b970b0ac9fec3cdd1ede1e2d7077",
+        "sha256": "cb1d3bb930f7464f92eb6a9c19f10d58b7e84aa2dad7c434ba025282f4ccdbf9",
         "version": "unknown"
       }
     },
@@ -71,7 +71,7 @@
       "max_context_length": "max_model_len",
       "scenario": "inferencex-agentx-mvp",
       "thinking": "on",
-      "workload_spec": "/home/runner/_work/blis-config-search/blis-config-search/workloads/agentx-run-recipe.yaml",
+      "workload_spec": "/home/runner/work/blis-config-search/blis-config-search/workloads/agentx-run-recipe.yaml",
       "workload_spec_relative": "workloads/agentx-run-recipe.yaml",
       "workload_spec_sha256": "f9ee0a3428b556fbae00a7215c3b7bf76dd6a15cac0b60c63c1f86766b6c991a"
     },
